@@ -27,6 +27,25 @@ noStroke();
 ellipse(200,100,100,100);
 
 
+//moustache
+stroke(118,62,1);
+strokeWeight(10);
+line(230,120,250,120);
+
+
+//mouth
+stroke(0);
+strokeWeight(5);
+line(210,130,240,130);
+line(200,125,210,130);
+
+
+//hair
+fill(118,62,1);
+noStroke();
+ellipse(150,100,30,70);
+
+
 //hat
 fill(255,0,0);
 noStroke();
@@ -42,11 +61,10 @@ noStroke();
 ellipse(200,50,60,40);
 stroke(255,0,0);
 strokeWeight(5);
-line(185,50,190,45);
-line(190,45,195,50);
-line(195,50,200,45);
-line(200,45,205,50);
-
+line(180,55,190,45);
+line(190,45,200,55);
+line(200,55,210,45);
+line(210,45,220,55);
 
 
 //nose
@@ -103,3 +121,5 @@ fill(255);
 noStroke();
 ellipse(120,220,40,40);
 ellipse(290,220,40,40);
+
+save("game_character.png");
