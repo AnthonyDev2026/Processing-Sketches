@@ -1,1 +1,12 @@
-
+size(200,200);
+background(0,131,12);
+strokeWeight(5);
+fill(255);
+rect(40,40,120,120);
+noStroke();
+fill(0);
+ellipse(130,70,25,25);
+ellipse(130,130,25,25);
+ellipse(100,100,25,25);
+ellipse(70,70,25,25);
+ellipse(70,130,25,25);
