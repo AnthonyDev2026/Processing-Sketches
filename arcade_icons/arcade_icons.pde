@@ -42,3 +42,20 @@ rect(95,285,10,30);
 
 
 // My icon (bottom-right quarter)
+noStroke();
+fill(200);                              //light grey
+rect(295,210,20,100);
+triangle(295,210,315,210,305,200);
+fill(180);                              //darker grey
+triangle(305,200,315,210,305,210);
+rect(305,210,10,100);
+stroke(0);
+strokeWeight(1);
+line(305,200,305,315);
+noStroke();
+fill(165,102,0);                        //light brown
+rect(270,300,70,10);
+fill(124,76,0);                         //dark brown
+rect(300,310,10,50);
+fill(206,166,4);
+ellipse(305,360,15,15);
