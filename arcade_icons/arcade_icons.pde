@@ -59,3 +59,4 @@ fill(124,76,0);                         //dark brown
 rect(300,310,10,50);
 fill(206,166,4);
 ellipse(305,360,15,15);
+save("arcade_icons.png");

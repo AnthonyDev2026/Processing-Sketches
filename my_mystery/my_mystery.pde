@@ -17,3 +17,4 @@ noStroke();
 line(20,60,180,60);
 ellipse(80,85,10,20);
 ellipse(120,85,10,20);
+save("my_mystery.png");
