@@ -31,9 +31,14 @@ ellipse(324,90,12,14);
 
 
 // Power-up (bottom-left quarter)
-
-
-
+stroke(170,136,0);          //darker gold
+strokeWeight(5);
+fill(222,178,0);            //gold
+ellipse(100,300,75,100);
+strokeWeight(8);
+ellipse(100,300,40,65);
+strokeWeight(5);
+rect(95,285,10,30);
 
 
 // My icon (bottom-right quarter)
