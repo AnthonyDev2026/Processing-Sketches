@@ -1,6 +1,6 @@
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
-// By: Anthony Delgado
+// By: Anthony 
 
 int ghostX = 300;  //The center of the ghost's dome
 int ghostY = 80;
