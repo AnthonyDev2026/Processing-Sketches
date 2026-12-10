@@ -2,9 +2,10 @@
 // A ghost that moves, drawn with variables
 // By: Anthony
 
-int ghostX = 50;  //The center of the ghost's dome
-int ghostY = 150;
-int speed = 3;    //pixels per frame
+// Data dictionary
+int ghostX = 50;    // The center of the ghost's dome (x), in pixels: 50 to 350
+int ghostY = 150;   // The center of the ghost's dome (y), in pixels: 50 to 330
+int speed = 3;      // speed of the ghost, pixels per frame: 1 to 5
 
 void setup() {
   size(400, 400);
@@ -30,5 +31,5 @@ void draw() {
   ellipse(ghostX - 12, ghostY + 10, 12, 14);
   ellipse(ghostX + 24, ghostY + 10, 12, 14);
   ghostX = min(ghostX + speed, width - 50);    // float right and stop at the edge
-  //println("ghostX is " + ghostX);
+  println("ghostX is " + ghostX);
 }
